@@ -1,0 +1,197 @@
+/* ------------------------------- */
+/* RESET DE BASE ET TYPOGRAPHIE */
+/* ------------------------------- */
+body {
+    font-family: 'Arial', sans-serif;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+/* ------------------------------- */
+/* NAVBAR */
+/* ------------------------------- */
+.navbar {
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+    padding: 10px 0;
+}
+
+.navbar .nav-link {
+    margin-left: 15px;
+    font-weight: 500;
+    transition: color 0.2s;
+}
+
+.navbar .nav-link:hover {
+    color: #007bff;
+}
+
+.navbar .navbar-brand {
+    font-weight: bold;
+    font-size: 1.5rem;
+}
+
+/* ------------------------------- */
+/* HERO SECTION */
+/* ------------------------------- */
+.hero-section {
+    background-image: url('./kairos.jpeg'); /* chemin exact de ton image */
+    background-size: cover;
+    background-position: center;
+    height: 100vh;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    perspective: 1000px; /* effet 3D global */
+}
+
+.hero-section .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0,0,0,0.5);
+}
+
+.hero-section .container {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+    transform: translateZ(0);
+    transition: transform 0.3s ease;
+}
+
+.hero-section:hover .container {
+    transform: translateZ(20px);
+}
+
+.hero-section h1,
+.hero-section p {
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0,0,0,0.7);
+}
+
+.hero-section .btn {
+    margin-top: 15px;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.hero-section .btn:hover {
+    transform: translateY(-5px) scale(1.05);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.4);
+}
+
+/* ------------------------------- */
+/* MENU SECTION */
+/* ------------------------------- */
+.menu-section h2 {
+    font-weight: bold;
+    margin-bottom: 40px;
+    text-align: center;
+}
+
+.menu-section .card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    transform-style: preserve-3d;
+    perspective: 1000px;
+    cursor: pointer;
+}
+
+.menu-section .card:hover {
+    transform: rotateY(10deg) translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+
+.menu-section .card img {
+    height: 200px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+/* ------------------------------- */
+/* À PROPOS DE NOUS */
+/* ------------------------------- */
+#about {
+    background-color: #f8f9fa;
+    padding: 60px 0;
+}
+
+#about h2 {
+    font-weight: bold;
+    margin-bottom: 20px;
+    text-align: center;
+}
+
+#about p {
+    font-size: 1.1rem;
+    color: #333;
+}
+
+#about img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    display: block;
+    margin: 0 auto;
+}
+
+/* ------------------------------- */
+/* CONTACT FORMULAIRE */
+/* ------------------------------- */
+#contact {
+    padding: 60px 0;
+}
+
+form label {
+    font-weight: 500;
+}
+
+form .form-control {
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+form .btn {
+    border-radius: 5px;
+}
+
+/* ------------------------------- */
+/* FOOTER */
+/* ------------------------------- */
+footer {
+    background-color: #222;
+    color: #fff;
+    padding: 20px 0;
+    text-align: center;
+}
+
+footer p {
+    margin: 0;
+    font-size: 0.9rem;
+}
+
+/* ------------------------------- */
+/* RESPONSIVE (MOBILE) */
+/* ------------------------------- */
+@media (max-width: 768px) {
+    .hero-section h1 {
+        font-size: 2rem;
+    }
+    .hero-section p {
+        font-size: 1rem;
+    }
+    .menu-section .card img {
+        height: 180px;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-section h1 {
+        font-size: 1.5rem;
+    }
+    .hero-section p {
+        font-size: 0.9rem;
+    }
+}
